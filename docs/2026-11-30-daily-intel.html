@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026-11-30 Daily Source Intelligence 中文日报">
+  <meta name="theme-color" content="#101c2c">
+  <title>2026-11-30 Daily Source Intelligence</title>
+  <style>
+:root {
+  --ink: #17202e;
+  --muted: #697382;
+  --paper: #fbfaf7;
+  --canvas: #f0eee8;
+  --line: #d9d6ce;
+  --navy: #101c2c;
+  --navy-soft: #18283d;
+  --accent: #d5a650;
+  --accent-soft: #f5e8c9;
+  --blue: #356ba6;
+  --white: #ffffff;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { color: #1e4f83; }
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 12px;
+  left: 12px;
+  padding: 10px 14px;
+  background: var(--white);
+  color: var(--navy);
+  font-weight: 700;
+  transform: translateY(-180%);
+}
+.skip-link:focus { transform: translateY(0); }
+.shell { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+.site-header {
+  background: var(--navy);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--white);
+}
+.site-header .shell {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--white);
+  font-size: 0.78rem;
+  font-weight: 760;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.brand-mark {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: var(--accent);
+  font: 700 0.72rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.header-note {
+  color: #aeb8c5;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+.eyebrow {
+  margin: 0 0 18px;
+  color: var(--accent);
+  font: 700 0.72rem/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.button {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 20px;
+  border: 1px solid currentColor;
+  font-weight: 700;
+  text-decoration: none;
+}
+.button-primary { background: var(--accent); border-color: var(--accent); color: var(--navy); }
+.button-primary:hover { background: #e1b766; color: var(--navy); }
+.button-quiet { color: #dbe2eb; }
+.button-quiet:hover { background: rgba(255, 255, 255, 0.08); color: var(--white); }
+.site-footer {
+  background: var(--navy);
+  color: #9ca8b7;
+  padding: 32px 0;
+  font-size: 0.82rem;
+}
+.site-footer .shell { display: flex; justify-content: space-between; gap: 24px; }
+.site-footer a { color: #dce3eb; }
+.local-evidence {
+  display: inline;
+  color: #5f6874;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+}
+.local-evidence small {
+  display: inline-block;
+  margin-left: 0.32em;
+  padding: 0.08em 0.38em;
+  border: 1px solid #c9c4b9;
+  border-radius: 999px;
+  color: #73684f;
+  font-size: 0.68em;
+  line-height: 1.45;
+  text-decoration: none;
+  vertical-align: 0.08em;
+}
+@media (max-width: 680px) {
+  .shell { width: min(100% - 28px, 1160px); }
+  .header-note { display: none; }
+  .site-footer .shell { display: block; }
+}
+
+.report-hero {
+  background: var(--navy);
+  color: var(--white);
+  padding: 72px 0 78px;
+}
+.report-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.72fr);
+  gap: 80px;
+  align-items: end;
+}
+.report-hero h1 {
+  max-width: 720px;
+  margin: 0;
+  font-family: Georgia, "Noto Serif SC", "Songti SC", serif;
+  font-size: clamp(3rem, 7vw, 6.4rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 0.92;
+}
+.report-hero h1 span { display: block; color: #cfd8e4; }
+.report-deck {
+  max-width: 620px;
+  margin: 26px 0 0;
+  color: #b9c4d1;
+  font-size: 1rem;
+}
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.metric { min-height: 122px; padding: 22px; border-right: 1px solid rgba(255, 255, 255, 0.14); }
+.metric:last-child { border-right: 0; }
+.metric strong {
+  display: block;
+  color: var(--white);
+  font: 500 clamp(1.7rem, 4vw, 2.6rem)/1 Georgia, "Noto Serif SC", serif;
+}
+.metric span {
+  display: block;
+  margin-top: 12px;
+  color: #9eabba;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  letter-spacing: 0.08em;
+}
+.report-layout {
+  width: min(1160px, calc(100% - 40px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr);
+  gap: 70px;
+  padding: 64px 0 100px;
+}
+.report-rail { align-self: start; position: sticky; top: 28px; }
+.rail-date {
+  display: block;
+  padding-top: 15px;
+  border-top: 3px solid var(--accent);
+  font: 700 0.76rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.08em;
+}
+.rail-note { margin: 14px 0 26px; color: var(--muted); font-size: 0.78rem; }
+.rail-link { font-size: 0.82rem; font-weight: 700; }
+.rail-toc { margin: 28px 0; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.rail-toc strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #7b705c;
+  font: 700 0.68rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.1em;
+}
+.rail-toc a {
+  display: block;
+  padding: 5px 0;
+  color: #5d6875;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.rail-toc a:hover { color: var(--blue); }
+.report-content {
+  min-width: 0;
+  padding: 8px 0 0;
+  font-size: 1rem;
+}
+.report-content > h2 {
+  margin: 72px 0 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-family: Georgia, "Noto Serif SC", "Songti SC", serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+}
+.report-content > h2:first-child { margin-top: 0; }
+.report-content h3 {
+  margin: 46px 0 17px;
+  color: #24354a;
+  font-size: 1.18rem;
+  line-height: 1.4;
+}
+.report-content p { margin: 0 0 20px; }
+.report-content ul, .report-content ol { margin: 0 0 26px; padding-left: 1.3em; }
+.report-content li { margin: 0 0 12px; padding-left: 0.28em; }
+.report-content li::marker { color: #b8852e; }
+.report-content code {
+  padding: 0.12em 0.38em;
+  border: 1px solid #e0ddd5;
+  border-radius: 3px;
+  background: #f5f2eb;
+  color: #28486b;
+  font: 0.88em/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.report-content pre {
+  overflow-x: auto;
+  margin: 28px 0;
+  padding: 22px;
+  border-left: 3px solid var(--accent);
+  background: var(--navy);
+  color: #e7edf4;
+}
+.report-content pre code { padding: 0; border: 0; background: transparent; color: inherit; }
+.report-content blockquote {
+  margin: 28px 0;
+  padding: 4px 0 4px 22px;
+  border-left: 3px solid var(--accent);
+  color: #4e5b69;
+}
+.table-wrap {
+  overflow-x: auto;
+  margin: 30px 0 42px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  box-shadow: 0 14px 34px rgba(28, 37, 48, 0.06);
+}
+table { width: 100%; border-collapse: collapse; min-width: 820px; }
+th, td { padding: 16px 17px; border-bottom: 1px solid #e3e0d9; text-align: left; vertical-align: top; }
+th {
+  background: #e9e6de;
+  color: #4f5964;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+td { font-size: 0.9rem; line-height: 1.62; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: #f8f5ee; }
+td:first-child { color: #8b631e; font-weight: 750; white-space: nowrap; }
+@media (max-width: 900px) {
+  .report-hero { padding: 54px 0 60px; }
+  .report-hero-grid { grid-template-columns: 1fr; gap: 44px; }
+  .report-layout { grid-template-columns: 1fr; gap: 36px; }
+  .report-rail { position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 36px; align-items: end; }
+  .rail-toc { grid-column: 1 / -1; margin: 4px 0; }
+  .rail-toc a { display: inline-block; margin-right: 16px; }
+  .rail-note { margin-bottom: 0; }
+}
+@media (max-width: 680px) {
+  .report-hero h1 { font-size: clamp(3rem, 16vw, 4.6rem); }
+  .metrics-grid { grid-template-columns: 1fr; }
+  .metric { min-height: auto; border-right: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+  .metric:last-child { border-bottom: 0; }
+  .report-layout { width: min(100% - 28px, 1160px); padding-top: 42px; }
+  .report-rail { display: block; }
+  .report-content { font-size: 0.96rem; }
+}
+@media print {
+  .site-header, .report-rail, .site-footer { display: none; }
+  body { background: #fff; }
+  .report-hero { padding: 24px 0; background: #fff; color: #000; }
+  .report-hero h1, .report-hero h1 span { color: #000; }
+  .report-deck, .eyebrow { color: #444; }
+  .metrics-grid { border-color: #aaa; }
+  .metric, .metric strong, .metric span { color: #000; border-color: #aaa; }
+  .report-layout { display: block; width: 100%; padding: 24px 0; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#content">跳到日报正文</a>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="index.html"><span class="brand-mark">DSI</span>Daily Source Intelligence</a>
+      <span class="header-note">公开信号 · 来源证据 · 中文简报</span>
+    </div>
+  </header>
+  <section class="report-hero">
+    <div class="shell report-hero-grid">
+      <div>
+        <p class="eyebrow">Daily briefing / 2026-11-30</p>
+        <h1>Daily Source <span>Intelligence</span></h1>
+        <p class="report-deck">围绕预设主题整理公开信号，保留证据边界，并转化为结构化中文日报。</p>
+      </div>
+      <div class="metrics-grid" aria-label="本期信号统计">
+        <div class="metric"><strong>10</strong><span>唯一信号<br>UNIQUE SIGNALS</span></div>
+        <div class="metric"><strong>10</strong><span>北京时间窗口内<br>IN WINDOW</span></div>
+        <div class="metric"><strong>0</strong><span>时间未知边界<br>TIME UNKNOWN</span></div>
+      </div>
+    </div>
+  </section>
+  <main class="report-layout" id="content">
+    <aside class="report-rail">
+      <div>
+        <span class="rail-date">2026-11-30</span>
+        <p class="rail-note">Asia / Shanghai<br>Evidence-backed</p>
+      </div>
+      <nav class="rail-toc" aria-label="日报目录"><strong>CONTENTS</strong><a href="#直接答案">直接答案</a><a href="#采集范围">采集范围</a><a href="#今日高信号">今日高信号</a><a href="#按主题分组摘要">按主题分组摘要</a><a href="#来源证据表">来源证据表</a><a href="#x-twitter-覆盖说明">X/Twitter 覆盖说明</a><a href="#不确定性与待验证项">不确定性与待验证项</a><a href="#当天产物">当天产物</a><a href="#边界与验证">边界与验证</a></nav>
+      <a class="rail-link" href="index.html">← 返回日报归档</a>
+    </aside>
+    <article class="report-content"><h2 id="直接答案">直接答案</h2>
+<p>2026-11-30 的统一采集在一次系统网络重试后完成。目标日信号清单有 10 条，均来自 twitterapi.io 的 direct-x 结果；其中 2 条值得关注：Aaron Levie 对企业长时运行智能体落地难点的说明，以及 Amjad Masad 对 AI 加速科学发现的判断。未把个人观点或转帖当成已验证事实。</p>
+<p>播客采集状态为 ok：follow-builders offered 1 集，0 集在目标日内、1 集在窗口外，transcript 状态为 ok，单集链接状态为 ok。详细边界和工件见<span class="local-evidence" title="本地证据归档未随公开站点发布">播客状态<small>本地证据</small></span>、<span class="local-evidence" title="本地证据归档未随公开站点发布">上游快照<small>本地证据</small></span>及<span class="local-evidence" title="本地证据归档未随公开站点发布">本地 transcript<small>本地证据</small></span>。</p>
+<h2 id="采集范围">采集范围</h2>
+<ul>
+<li>目标日为北京时间 2026-11-30。按要求运行统一命令两次：首轮 6 个 RSS 源出现 TLS/连接错误，系统网络重试后仍有相同 6 个源失败。</li>
+<li>RSS/Atom 共 33 个源，27 个成功；48 条匹配条目的原文读取 48/48 成功。失败源与边界见<span class="local-evidence" title="本地证据归档未随公开站点发布">RSS 结果<small>本地证据</small></span>。</li>
+<li>AIHOT 精选源 fetch 状态 ok，保留最新 50 条、站内 URL、GUID、feed snapshot 与原文链接状态。50 条发布时间均已知、原文链接状态均为 ok，但 50 条都在目标日窗口外，因此按规则未打开原文；AIHOT 内容等级为 secondary-source。</li>
+<li>GitHub Releases 的 Atom 兜底 7/7 成功；一手重点 release body 5 条 ok、5 条 limited。GitHub Trending 解析 10 个项目，榜单描述与 README 均为 10/10。</li>
+<li>官方页面 4 个 ok、1 个 limited、0 个 failed；Anthropic Engineering 索引保存成功，但解析出 0 个有效文章卡片。</li>
+<li>twitterapi.io 的 50/50 账号请求成功，返回 920 条原始推文，保留 132 条 direct-x。该覆盖不是完整时间线。</li>
+<li>follow-builders 状态 ok，offered/inside/outside/unknown 为 1/0/1/0；transcript ok/limited 为 1/0，单集链接 ok/limited 为 1/0，上游错误 0。它是中央 feed 实际提供的 1 集，不表示逐一核对全部节目。</li>
+</ul>
+<h2 id="今日高信号">今日高信号</h2>
+<ol>
+<li>Aaron Levie 认为，长时运行的企业智能体需要逐场景处理系统集成、升级、评测、上下文衰减和人工决策，并把 FDE 机会归因于垂直领域的定制实施与变更管理。这是其对企业落地的直接观点，没有提供客户部署指标或独立验证。<a href="https://x.com/levie/status/2127123010494865813" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）</li>
+<li>Amjad Masad 将 AI 的科学价值描述为搜索并重组现有知识，同时提出“重组”不等于提出新概念或质疑基础前提，并担心自动化筛选低垂果实后压缩人类基础发现空间。这是作者的分析框架，不是实证结论。<a href="https://x.com/amasad/status/2127126504438214988" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）</li>
+</ol>
+<h2 id="按主题分组摘要">按主题分组摘要</h2>
+<h3 id="rss-atom-与官方页面">RSS / Atom 与官方页面</h3>
+<p>当前目标日的阅读清单未包含 RSS、GitHub release 或官方页面正文候选；本日报不把 feed 中较早的材料写成 11 月 30 日新发布。48 条命中 RSS 正文仍已归档并计入覆盖，明细见<span class="local-evidence" title="本地证据归档未随公开站点发布">阅读清单<small>本地证据</small></span>、<span class="local-evidence" title="本地证据归档未随公开站点发布">RSS 原始结果<small>本地证据</small></span>和<span class="local-evidence" title="本地证据归档未随公开站点发布">官方页面状态<small>本地证据</small></span>。</p>
+<h3 id="一手重点源-first-party-openai-claude-code">一手重点源 / First-party OpenAI &amp; Claude Code</h3>
+<ul>
+<li>OpenAI Blog 本轮返回 5 篇页面，全文抓取状态均为 ok；feed 标注日期为 11 月 24 日，不属于目标日新增。原始条目与正文状态见<span class="local-evidence" title="本地证据归档未随公开站点发布">RSS 结果<small>本地证据</small></span>。</li>
+<li>OpenAI Codex 返回 0.174.0-alpha.5 至 0.174.0-alpha.9 5 条，最新一条更新时间为 11 月 27 日；5/5 Atom 正文只有版本标签，状态均为 limited，不能据此推断功能变化。<span class="local-evidence" title="本地证据归档未随公开站点发布">Codex 发布归档<small>本地证据</small></span>。</li>
+<li>Claude Code 返回 v2.1.328 至 v2.1.332 5 条，最新一条更新时间为 11 月 25 日，5/5 正文可读。v2.1.332 的发布说明包括 MCP server skills、PreSkillShellCommand hook、会话恢复和工具调用修复；这些是 11 月 25 日的 release 内容，不是目标日更新。<span class="local-evidence" title="本地证据归档未随公开站点发布">v2.1.332 正文<small>本地证据</small></span>；索引见<span class="local-evidence" title="本地证据归档未随公开站点发布">GitHub 发布结果<small>本地证据</small></span>。</li>
+</ul>
+<h3 id="github-trending-每日热门项目">GitHub Trending 每日热门项目</h3>
+<p>本节基于 Trending 描述和本地 README 归纳。Trending 只用于发现线索；上榜不验证项目效果、采用情况、安全性或维护质量。</p>
+<ul>
+<li><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener noreferrer">elementalsouls/Claude-BugHunter</a>：面向获授权安全测试的 Claude 技能包。README 描述了按漏洞类别组织的侦察、测试、验证和报告流程，以及 Burp MCP 接入；项目自述含 85 个技能。它要求只测试自有或书面授权目标，并排除内网横向移动和漏洞武器化。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">obra/superpowers</a>：为编码代理提供从需求澄清、设计与计划，到测试驱动实现、子代理协作、审查和分支收尾的开发流程技能。它把代理工作扩展到工程流程管理；README 的流程说明不代表已验证不同宿主下的效果。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener noreferrer">HKUDS/CLI-Anything</a>：尝试为专业软件生成代理可调用的命令行接口，以结构化命令减少对图形界面操作的依赖。README 描述分析、设计、实现、测试和文档等七阶段流程，并称接口调用真实软件后端；“支持应用数”和测试数量属于项目自述，未独立核验。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener noreferrer">jingyaogong/minimind</a>：面向学习者的小型语言模型训练与复现项目，提供模型结构、数据处理、预训练、微调、偏好优化、工具调用和 Agentic RL 代码。README 称主线约 64M 参数；“两小时”指单张 RTX 3090 完成一次 SFT epoch，“约 3 元”对应该次 GPU 租用成本，不是通用训练保证。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">cursor/plugins</a>：Cursor 官方插件与插件规范仓库。每个插件放在独立目录，以 .cursor-plugin/plugin.json 清单组织，覆盖开发工具、生产力应用和服务集成；清单本身不能确认每个集成的权限与可靠性。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">firecrawl/firecrawl</a>：网页抓取、搜索和浏览器交互工具。README 区分本地单文件工具、自托管服务和云服务；本地形态可输出 Markdown 并提供本机 API/MCP，自托管形态使用队列、worker 和数据库。云端数据提供方数量属于项目自述，三种部署的能力也不相同。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener noreferrer">nginx/nginx</a>：开源 Web 服务器，也用于负载均衡、反向代理、API 网关和内容缓存。README 提供模块、配置和运行时的入门路径；本次上榜只说明发现热度，没有显示当天的新版本或功能变化。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener noreferrer">openvinotoolkit/openvino</a>：用于优化和部署深度学习推理的工具包。README 描述从 PyTorch、TensorFlow、ONNX 等模型转换到 x86/ARM CPU、Intel GPU 与 NPU 的部署路径；兼容性和性能仍需按具体模型及设备验证。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener noreferrer">cathrynlavery/diagram-design</a>：适用于多种编码代理的图表技能，可生成单文件 HTML+SVG，README 列出 52 种图表类型，并支持从网站提取品牌颜色和字体。适合快速生成可打开的图表；用于私有站点前应检查网络访问与数据路径。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+<li><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener noreferrer">mvanhorn/last30days-skill</a>：让代理并行检索多个社区和网页来源，按互动度、相关性和新鲜度排序、合并话题后生成摘要。README 说明实际覆盖取决于可用集成、凭据或浏览器会话；热度排序不能替代来源可靠性审查，启用推理服务时研究主题与候选片段可能发送给所选服务。<span class="local-evidence" title="本地证据归档未随公开站点发布">README<small>本地证据</small></span></li>
+</ul>
+<h3 id="x-twitter-推主主题摘要">X/Twitter 推主主题摘要</h3>
+<p>以下按目标日的主题候选整理。每条 X 内容均标记 direct-x；主题分类和作者主张不等于外部核实。</p>
+<ul>
+<li><strong>LLM / Frontier Models：</strong> amasad 讨论模型搜索与重组知识的能力及其对原创科学发现的潜在影响；属个人判断。<a href="https://x.com/amasad/status/2127126504438214988" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。Hesamation 转发了对 AI 公司“反竞争”和“监管俘获”的批评，但未附政策原文或证据，不能作为行业事实。<a href="https://x.com/Hesamation/status/2127131634969243925" target="_blank" rel="noopener noreferrer">转帖</a>（direct-x）。另有一条涉及 Anthropic 与加密的短帖，没有上下文或可复核材料，不作为结论。<a href="https://x.com/Hesamation/status/2127129787051470948" target="_blank" rel="noopener noreferrer">帖子</a>（direct-x）。</li>
+<li><strong>AI Agent / Agentic Workflow：</strong> levie 认为跨场景长时代理需要处理集成、升级、评测、上下文衰减和人工决策。<a href="https://x.com/levie/status/2127123010494865813" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。EXM7777 列出小企业人工更新 CRM、手动运行内容流程等可自动化场景；这是市场机会判断，没有客户实施或收益数据。<a href="https://x.com/EXM7777/status/2127100026170245371" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。</li>
+<li><strong>AI Coding / Developer Tools：</strong> levelsio 主张平台应将单个产品违规限制在该产品并提供申诉，而不是连带封禁整个账号；这属于平台治理意见，并非编码工具更新。<a href="https://x.com/levelsio/status/2127099729783951839" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。</li>
+<li><strong>AI Governance / Public Legitimacy：</strong> amasad 关于科学发现的担忧属于个人框架，不是治理或政策证据。<a href="https://x.com/amasad/status/2127126504438214988" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。对竞争和监管的批评来自转帖，尚未核实。<a href="https://x.com/Hesamation/status/2127131634969243925" target="_blank" rel="noopener noreferrer">转帖</a>（direct-x）。</li>
+<li><strong>AI Infrastructure / Open Source：</strong> 目标日没有进入阅读清单的基础设施或开源高信号。</li>
+<li><strong>Indie Hacking / Solo Founder：</strong> EXM7777 主张个人创业者可用多个代理快速研究细分行业、每周测试多种产品方向；属于个人创业策略，没有转化率或收入数据。<a href="https://x.com/EXM7777/status/2127070835190223350" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。</li>
+<li><strong>Product / Growth / GTM：</strong> EXM7777 提到 CRM 更新和内容生产可作为小企业 AI 实施切入口，但未提供具体部署证据。<a href="https://x.com/EXM7777/status/2127100026170245371" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。levelsio 的产品级封禁与申诉建议是个人平台治理观点。<a href="https://x.com/levelsio/status/2127099729783951839" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。</li>
+<li><strong>AI Systems / Automation：</strong> EXM7777 将 CRM 和内容流程视为可用简单系统改造的人工工作；没有说明具体系统、权限、评测或运行结果。<a href="https://x.com/EXM7777/status/2127100026170245371" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。</li>
+<li><strong>Forward Deployed Engineering / Enterprise AI Deployment：</strong> levie 将 FDE 机会与场景级集成、评测、升级及变更管理联系起来；该观点与近期专题证据相近，没有新增客户结果数据。<a href="https://x.com/levie/status/2127123010494865813" target="_blank" rel="noopener noreferrer">原帖</a>（direct-x）。</li>
+</ul>
+<p>本日其他候选是转发的泛化语录或图像风格技巧，没有形成新的 AI 工程证据：Naval 语录<a href="https://x.com/marclou/status/2127093424801087649" target="_blank" rel="noopener noreferrer">转帖</a>、学习动力<a href="https://x.com/kloss_xyz/status/2127114916427600355" target="_blank" rel="noopener noreferrer">转帖</a>和图像风格复制建议<a href="https://x.com/EXM7777/status/2127130605045620776" target="_blank" rel="noopener noreferrer">转帖</a>，均为 direct-x；未纳入高信号。</p>
+<h3 id="播客-长对话">播客 / 长对话</h3>
+<p>follow-builders 提供 1 集，inside/outside/unknown 为 0/1/0，因此没有目标日内 transcript 洞察卡。该集是 Latent Space 的《How Clay Builds GTM Agents — Jeff Barg, Head of AI》，GUID 01a21990-d1c6-7354-bf88-7bee4614656f，发布时间 2026-11-26T22:44:44Z，位于目标日窗口外。transcript 状态 ok（94,273 字符），但 speaker 与 timestamp 覆盖均为 false；canonical 单集链接状态 ok，指向 YouTube 单集。此 transcript 是 follow-builders 聚合材料，未做音频复核，只反映中央 feed 提供内容，不代表全部配置节目均无更新。</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=qjPcaZf_plo" target="_blank" rel="noopener noreferrer">单集来源链接</a>（canonical link，secondary-source）</li>
+<li><span class="local-evidence" title="本地证据归档未随公开站点发布">follow-builders feed 快照<small>本地证据</small></span></li>
+<li><span class="local-evidence" title="本地证据归档未随公开站点发布">播客状态与覆盖<small>本地证据</small></span></li>
+<li><span class="local-evidence" title="本地证据归档未随公开站点发布">本地聚合 transcript<small>本地证据</small></span>（窗口外；本日报不据此写节目观点）</li>
+</ul>
+<h2 id="来源证据表">来源证据表</h2>
+<div class="table-wrap" role="region" aria-label="数据表" tabindex="0"><table><thead><tr><th>来源</th><th>实际状态与覆盖</th><th>证据及边界</th></tr></thead><tbody><tr><td>RSS</td><td>33 个源中 27 个成功；48/48 条匹配全文成功。</td><td><span class="local-evidence" title="本地证据归档未随公开站点发布">RSS 结果<small>本地证据</small></span>。6 个连接失败源详见“不确定性与待验证项”。</td></tr>
+<tr><td>AIHOT 精选 RSS</td><td>fetch ok；latest-50 全部窗口外，发布时间 50/50 已知、原文链接状态 50/50 ok、全文 50/50 skipped。</td><td><span class="local-evidence" title="本地证据归档未随公开站点发布">AIHOT feed snapshot<small>本地证据</small></span>与<span class="local-evidence" title="本地证据归档未随公开站点发布">RSS 结果<small>本地证据</small></span>。所有条目为 secondary-source；站内 URL 与 GUID 均保留。</td></tr>
+<tr><td>GitHub Releases</td><td>Atom 7/7；重点发布正文 5 ok、5 limited；GitHub REST API 失败后使用 Atom。</td><td><span class="local-evidence" title="本地证据归档未随公开站点发布">发布结果<small>本地证据</small></span>及<span class="local-evidence" title="本地证据归档未随公开站点发布">正文归档<small>本地证据</small></span>。limited 条目不据标题推断功能。</td></tr>
+<tr><td>GitHub Trending</td><td>10 个项目；榜单描述 10/10、README 10/10。</td><td><span class="local-evidence" title="本地证据归档未随公开站点发布">Trending 原始结果<small>本地证据</small></span>；逐项目 README 链接见上文。只作发现信号。</td></tr>
+<tr><td>官方页面</td><td>4 个 ok、1 个 limited、0 个 failed；Anthropic Engineering 解析 0 个文章卡片。</td><td><span class="local-evidence" title="本地证据归档未随公开站点发布">官方页面状态<small>本地证据</small></span>；<span class="local-evidence" title="本地证据归档未随公开站点发布">索引快照<small>本地证据</small></span>。</td></tr>
+<tr><td>X/Twitter</td><td>twitterapi.io 50/50 账号成功，920 条原始推文、132 条保留为 direct-x。</td><td><span class="local-evidence" title="本地证据归档未随公开站点发布">采集结果<small>本地证据</small></span>；<span class="local-evidence" title="本地证据归档未随公开站点发布">主题摘要<small>本地证据</small></span>。不承诺完整时间线。</td></tr>
+<tr><td>follow-builders 播客</td><td>状态 ok；offered/inside/outside/unknown 为 1/0/1/0，transcript 1/0，单集链接 1/0，上游错误 0。</td><td><span class="local-evidence" title="本地证据归档未随公开站点发布">播客状态<small>本地证据</small></span>；<span class="local-evidence" title="本地证据归档未随公开站点发布">feed 快照<small>本地证据</small></span>；<span class="local-evidence" title="本地证据归档未随公开站点发布">窗口外 transcript<small>本地证据</small></span>。transcript 为 secondary-source。</td></tr></tbody></table></div>
+<h2 id="x-twitter-覆盖说明">X/Twitter 覆盖说明</h2>
+<p>本轮通过 twitterapi.io 公开读取接口轮询 50 个配置账号，所有账号请求均成功；API 返回 920 条原始推文，流程保留 132 条 direct-x。目标日信号清单中有 10 条 direct-x。主题摘要只展示符合现有主题的候选，转帖、账号自述和未打开的链接仍是帖子证据，不等同于原始发布者全文、官方声明或独立核验。未出现在结果中的推文不代表账号没有更新，也不代表完整时间线覆盖。</p>
+<h2 id="不确定性与待验证项">不确定性与待验证项</h2>
+<ul>
+<li>首轮与一次系统网络重试后，以下 6 个 RSS 源仍失败：huggingface-blog、dwarkesh-patel、gwern、ted-mabrey、thomas-otter、sarah-constantin。错误包含 SSL/TLS 主机名校验、空响应和 SSL 握手失败；两轮统一采集产物均保留失败原因。</li>
+<li>GitHub REST API 未成功；GitHub Atom 7/7 作为降级路径成功。OpenAI Codex 5/5 release body limited，只读取到版本标题；Anthropic Engineering 索引解析 0 卡片，无法确认目标日是否发布文章。</li>
+<li>AIHOT 是最新 50 条的有界发现源。50 条都已知发布时间和原文链接状态，但发布时间均在目标日外；全文跳过属于按窗口执行，不能将站内摘要升级为已读原文。</li>
+<li>播客工件状态 ok，但仅代表 follow-builders 本轮实际提供 1 集。唯一单集在目标日外；尽管 transcript 可读且单集链接有效，本日报未读取窗口外 transcript，也不把 offered 1 写成节目无更新。transcript 未经音频复核，speaker/timestamp 覆盖缺失。详见<span class="local-evidence" title="本地证据归档未随公开站点发布">播客状态<small>本地证据</small></span>、<span class="local-evidence" title="本地证据归档未随公开站点发布">feed 快照<small>本地证据</small></span>和<span class="local-evidence" title="本地证据归档未随公开站点发布">transcript 工件<small>本地证据</small></span>。</li>
+<li>X/Twitter 仅覆盖 API 实际返回内容；Tim Sweeney 的批评经 Hesamation 转发，缺少原始政策材料；与 Anthropic 加密相关的短帖也没有上下文或可复核原文。均不作为确定事实。</li>
+<li>GitHub Trending 项目自述和 README 只能说明项目所描述的设计；榜单热度不证明真实效果、维护质量或安全性。Claude-BugHunter 明确限于授权测试；Firecrawl 和 last30days-skill 的联网或数据外发边界应按实际部署确认。</li>
+</ul>
+<h2 id="当天产物">当天产物</h2>
+<ul>
+<li>运行摘要：<span class="local-evidence" title="本地证据归档未随公开站点发布">run-summary.json<small>本地证据</small></span></li>
+<li>正文阅读清单：<span class="local-evidence" title="本地证据归档未随公开站点发布">report-reading-list.json<small>本地证据</small></span></li>
+<li>采集清单与播客计数：<span class="local-evidence" title="本地证据归档未随公开站点发布">manifest.json<small>本地证据</small></span></li>
+<li>播客状态、上游快照与窗口外 transcript：<span class="local-evidence" title="本地证据归档未随公开站点发布">podcast-items.json<small>本地证据</small></span>、<span class="local-evidence" title="本地证据归档未随公开站点发布">feed-podcasts.json<small>本地证据</small></span>、<span class="local-evidence" title="本地证据归档未随公开站点发布">transcript<small>本地证据</small></span></li>
+<li>X/Twitter 原始结果与主题摘要：<span class="local-evidence" title="本地证据归档未随公开站点发布">twitterapi-io-results.json<small>本地证据</small></span>、<span class="local-evidence" title="本地证据归档未随公开站点发布">twitter-topic-brief.json<small>本地证据</small></span></li>
+<li>候选审计：<span class="local-evidence" title="本地证据归档未随公开站点发布">JSON<small>本地证据</small></span>；<span class="local-evidence" title="本地证据归档未随公开站点发布">Markdown<small>本地证据</small></span></li>
+<li>趋势日报：<span class="local-evidence" title="本地证据归档未随公开站点发布">2026-11-30-trend-report.md<small>本地证据</small></span>；9 个无新增标记位于<span class="local-evidence" title="本地证据归档未随公开站点发布">趋势 raw 目录<small>本地证据</small></span></li>
+<li>日期化 JSON 与 HTML：<a href="2026-11-30-daily-intel.index.json">JSON</a>；<a href="2026-11-30-daily-intel.html">HTML</a></li>
+<li>当日报告：<a href="2026-11-30-daily-intel.md">2026-11-30-daily-intel.md</a></li>
+</ul>
+<h2 id="边界与验证">边界与验证</h2>
+<p>本报告以 2026-11-30 的 signals.json 和逐项阅读的 report-reading-list 为目标日信号依据；10 条阅读清单项均为结构化 direct-x，且没有 local body 文件。RSS/Atom 匹配正文、Trending README、Claude Code release 与播客聚合 transcript 的覆盖状态按原始归档分别报告，不把聚合 feed、上榜、转帖或单一作者观点提升为外部事实。重试后的 RSS 失败、Anthropic Engineering 解析限制及播客窗口边界已显式列明。</p>
+<p>候选审计共 63 条，10 条在报告覆盖、53 条未纳入正文；未覆盖项中 51 条在目标日外、1 条重复、1 条证据不足，均有 JSON disposition。严格日报校验通过，日期化 JSON/HTML 已生成。9 个 enabled trend 各有且只有一个 no-new-signal 标记；Phase 1 记录 9 个候选，Phase 2 验证通过且未触发专题正文重写。</p></article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell">
+      <span>Daily Source Intelligence · Evidence before interpretation.</span>
+      <a href="https://github.com/luobosibing2/daily-source-intelligence">GitHub repository ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
