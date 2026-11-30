@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "run_date": "2026-12-01",
+  "generated_at": "2026-12-01T05:59:08+08:00",
+  "report": {
+    "path": "docs/2026-12-01-daily-intel.md",
+    "sha256": "33012ae0669559f1e1e019afe16f808403fff72a676c9b27710b932a9e48db00"
+  },
+  "signals": {
+    "path": "raw/2026-12-01/signals.json",
+    "counts": {
+      "total": 12,
+      "inside_window": 11,
+      "unknown_time_boundary": 1
+    }
+  },
+  "candidate_audit": {
+    "path": "reviews/2026-12-01-candidate-audit.json",
+    "counts": {
+      "total": 56,
+      "covered": 12,
+      "missed": 44
+    },
+    "report_sha256": "33012ae0669559f1e1e019afe16f808403fff72a676c9b27710b932a9e48db00"
+  },
+  "trend_report": "trend/reports/2026-12-01-trend-report.md"
+}
